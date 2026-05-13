@@ -16,6 +16,7 @@
 
 html, body {
     min-height: 100vh;
+    font-size: 16px;
 }
 
 body {
@@ -54,8 +55,33 @@ h3, p, li, b {
     font-family: 'Outfit';
 }
 
+h1 {
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+h3, b {
+    font-weight: 600;
+}
+
 th {
     font-weight: normal;
+}
+
+td {
+    font-weight: 700;
+}
+
+p, li {
+    font-weight: 400;
 }
 
 body {
@@ -84,6 +110,10 @@ h2, td, .recipe__ingredients-list > li::marker, .recipe__instructions-list > li:
 
 h3, .recipe__prep-details-list > li::marker {
     color: hsl(332, 51%, 32%);
+}
+
+.recipe__prep-details-list > li::marker, .recipe__ingredients-list > li::marker {
+    font-size: 12px;
 }
 
 p, li, th {
@@ -124,4 +154,18 @@ li {
 th, td {
     text-align: left;
     padding:5px 0 5px 35px;
+}
+
+@media screen and (max-width: 450px) {
+   body {
+    position: relative;
+   }
+    .recipe__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    border-radius: 0;
+   } 
 }
